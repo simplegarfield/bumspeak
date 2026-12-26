@@ -140,3 +140,8 @@ dialog.avmodal{height:auto;max-height:92vh}.avbody{padding:8px 18px 22px;overflo
 /* szara kropka niedostępnych także w wiadomościach prywatnych i przy tworzeniu grupy */
 aside .av.off::after,.grow .av.off::after{content:"";position:absolute;right:-3px;bottom:-3px;width:10px;height:10px;border-radius:50%;border:3px solid #121214;background:radial-gradient(circle,#121214 2px,#82838b 2.500px)}
 .grow .av.off::after{border-color:#242429;background:radial-gradient(circle,#242429 2px,#82838b 2.500px)}
+.msg.sending{color:#6f7078}.msg.sending .direct,.msg.sending .embed{opacity:.5}.msg.sending.failed{color:#f57976}.msg.sending .blink{display:inline}
+.ucard{display:flex;align-items:center;gap:12px;max-width:432px;margin-top:6px;padding:16px;background:#222327;border:1px solid #34353b;border-radius:8px;white-space:normal}
+.ucard>.svg{color:#d3d6fd}.uinfo{flex:1;min-width:0}.uname{color:#dfe0e4;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.ubar{height:8px;margin-top:8px;background:#3f4047;border-radius:4px;overflow:hidden}.ubar i{display:block;width:0;height:100%;background:#5865f2;transition:width .2s}
+.ux{flex:none;width:32px;height:32px;padding:0;display:grid;place-items:center;color:#b5b6bd}.ux:hover{color:#fff}
