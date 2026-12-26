@@ -136,3 +136,7 @@ dialog.avmodal{height:auto;max-height:92vh}.avbody{padding:8px 18px 22px;overflo
 #auth h1{margin:0;text-align:center;font-size:24px}#auth label{display:flex;flex-direction:column;gap:8px;font-weight:500}#auth em{color:#f57976;font-style:normal}
 #auth input{height:48px;padding:0 12px;background:#1f1f23;border:1px solid #393a41;border-radius:8px}#auth input:focus{border-color:#5865f2;outline:0}
 #auth .blue{height:48px}.blink{align-self:flex-start;padding:0;color:#4a9ff5;font-size:14px}.error{color:#f57976;font-size:14px}
+.pending-tab .badge{display:inline-block;margin-left:6px}
+/* szara kropka niedostępnych także w wiadomościach prywatnych i przy tworzeniu grupy */
+aside .av.off::after,.grow .av.off::after{content:"";position:absolute;right:-3px;bottom:-3px;width:10px;height:10px;border-radius:50%;border:3px solid #121214;background:radial-gradient(circle,#121214 2px,#82838b 2.500px)}
+.grow .av.off::after{border-color:#242429;background:radial-gradient(circle,#242429 2px,#82838b 2.500px)}
